@@ -253,8 +253,11 @@ export class IOBuffer {
       const lengthNeeded = this.offset + byteLength;
       const newLength = lengthNeeded * 2;
       const newArray = new Uint8Array(newLength);
-      newArray.set(new Uint8Array(this.buffer));
+      newArray.set(
+        new Uint8Array(this.buffer, this.byteOffset, this.byteLength),
+      );
       this.buffer = newArray.buffer;
+      this.byteOffset = 0;
       this.length = newLength;
       this.byteLength = newLength;
       this._data = new DataView(this.buffer);
