@@ -1,5 +1,12 @@
 # Changelog
 
+## [6.0.2](https://github.com/image-js/iobuffer/compare/v6.0.1...v6.0.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* keep the viewed bytes when ensureAvailable grows a view-backed buffer ([#91](https://github.com/image-js/iobuffer/issues/91)) ([8251c4f](https://github.com/image-js/iobuffer/commit/8251c4ff06c79ca26385f8f385b8d627912a3bf9))
+
 ## [6.0.1](https://github.com/image-js/iobuffer/compare/v6.0.0...v6.0.1) (2025-08-13)
 
 
